@@ -1,0 +1,1 @@
+- [Shorthand](https://github.com/rjortega/knowledge_database/wiki/shorthand)
