@@ -1,6 +1,6 @@
 # Beginnings...
 
-Entry #1 - 18 June 2019
+June 18, 2019
 
 My name is Ricardo, and I am three weeks into my bootcamp for Software Development at Flatirons School! I'm coming into this program with very little coding knowledge. Like many others, I tried learning on my own and it took me a while to realize that I wasn't getting anywhere fast enough. So, I finally looked into coding schools and here I am. Very, very tired but in spite of that I'm enjoying it. Some days are better than others, for sure. Some days I feel at the top of my game, others I just want to go home and sleep for a whole day.
 
