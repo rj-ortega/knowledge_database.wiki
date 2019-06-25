@@ -1,5 +1,5 @@
 - [Home](https://github.com/rjortega/knowledge_database/wiki)
 - [Beginnings](https://github.com/rjortega/knowledge_database/wiki/beginnings)
-- [Ruby :diamonds:](https://github.com/rjortega/knowledge_database/wiki/ruby)
+- [Ruby](https://github.com/rjortega/knowledge_database/wiki/ruby)
     * [Shorthand](https://github.com/rjortega/knowledge_database/wiki/shorthand)
-- [Git :octocat:](https://github.com/rjortega/knowledge_database/wiki/git)
+- [Git](https://github.com/rjortega/knowledge_database/wiki/git)
