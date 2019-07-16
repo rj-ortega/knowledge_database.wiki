@@ -22,7 +22,7 @@ end
 This is the same as writing:
 
 ```ruby
-puts "array empty" if array.empty?`
+puts "array empty" if array.empty?
 ```
 
 ### `if`, `then`
