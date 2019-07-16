@@ -6,41 +6,54 @@ As I write code one thing I try to remember is to keep my code short and simple.
 
 So, to start with let me point out that you only want to do these shorthand refactors if your `if` statements are short. How short? I'll leave that up to your own judgment, but you don't want complex code that will make it too hard to read or too long that you forget the case statement to begin with. So, let's get into it with some examples so you can start putting these into practice!
 
-In all the following cases the puts is `"array empty"`
-### `if` `then`
+In all the following cases the code puts `"array empty"`
+
+### `if`
 In this case, we have a simple conditional statement. If some condition returns true, then run the next code, otherwise, ignore it. For example:
 
-```array = []
+```ruby
+array = []
 
 if array.empty?
   puts "array empty"
-end```
+end
+```
 
 This is the same as writing:
 
-`puts "array empty" if array.empty?`
+```ruby
+puts "array empty" if array.empty?`
+```
 
 ### `if`, `then`
 This is also called a ternary operator, which is found in some other languages. If we continue with the same example:
 
-```if array.empty?
+```ruby
+if array.empty?
   puts "array empty"
 else
   puts "things in array" 
-end```
+end
+```
 
 This is the same as writting: 
 
-`array.empty? ? puts("array empty") : puts("things in array")`
+```ruby
+array.empty? ? puts("array empty") : puts("things in array")
+```
 
 ### Bonus! `unless`
 So what about `unless`? Basically, I see it as the opposite of `if` i.e. `if not`. Let's put that into an example:
 
+```ruby
 unless array.any?
   puts "array empty"
 end
+```
 
+```ruby
 puts "array empty" unless array.any?
+```
 
 Side note: Don't use `else` with `unless`, it's basically a double negative and who doesn't dislike those?
 
