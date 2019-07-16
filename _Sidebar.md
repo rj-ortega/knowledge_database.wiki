@@ -1,6 +1,6 @@
 - [Home](https://github.com/rjortega/knowledge_database/wiki)
 - [Beginnings](https://github.com/rjortega/knowledge_database/wiki/beginnings)
 - [Ruby](https://github.com/rjortega/knowledge_database/wiki/ruby)
-    * [If, Elsif Shorthand](https://github.com/rjortega/knowledge_database/wiki/shorthand)
-    * [Method Shorthand - Turning your methods to "{}" and "&:"(https://github.com/rjortega/knowledge_database/wiki/method_shorthand)
+    * [If, Elsif Shorthand - Ternary Operators](https://github.com/rjortega/knowledge_database/wiki/if_shorthand)
+    * [Method Shorthand - Turning your methods to "{}" and "&:"](https://github.com/rjortega/knowledge_database/wiki/method_shorthand)
 - [Git](https://github.com/rjortega/knowledge_database/wiki/git)
