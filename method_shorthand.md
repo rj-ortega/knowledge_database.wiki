@@ -34,7 +34,7 @@ As you can see, we shortened three lines into just one. The intention is clear a
 
 Ok, now on to the more complicated stuff. Or, if you prefer, just start using the previous syntax and don't worry about this more complex shorthand yet.
 
-![IT Walk Away](assets/walk_away.mp4)
+![](assets/knowledge_is_power.gif)
 
 
 First let's talk about `&:`. This is actually Symbol#to_proc, meaning there are two things going on here. The `&` operator takes the operand and calls the `to_proc` method on it. The `:` is just referring to the symbol of whatever follows.
