@@ -4,7 +4,7 @@ As I write code I always try to refactor as opposed to having it be one big task
 
 My previous post was about shorthand for <a href="https://github.com/rj-ortega/knowledge_database/wiki/if_shorthand">if statements</a> but this time I would like to focus on method shorthand. Basically, the goal of shorthand is to make your code easier to read, the intent clear. What you don't want is to use shorthand to make 5 lines of code into 1 thinking that'd make it more compact but instead adding unnecessary complexity.
 
-The first way of shortenning your methods is simply a change of syntax using brackets instead of "do"s and "end"s, whereas the second way uses an operator that may seem complicated at first, but hopefully it'll make sense by the end.
+The first way of shortenning your methods is simply a change of syntax using brackets instead of `do`s and `end`s, whereas the second way uses an operator that may seem complicated at first, but hopefully it'll make sense by the end.
 
 ### Brackets {}
 
@@ -34,7 +34,7 @@ As you can see, we shortened three lines into just one. The intention is clear a
 
 Ok, now on to the more complicated stuff. Or, if you prefer, just start using the previous syntax and don't worry about this more complex shorthand yet.
 
-![IT Walk Away](https://github.com/rj-ortega/knowledge-database/assets/walk_away.mp4)
+![IT Walk Away](/assets/walk_away.mp4)
 
 
 First let's talk about `&:`. This is actually Symbol#to_proc, meaning there are two things going on here. The `&` operator takes the operand and calls the `to_proc` method on it. The `:` is just referring to the symbol of whatever follows.
