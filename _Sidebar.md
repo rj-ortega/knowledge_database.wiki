@@ -3,4 +3,5 @@
 - [Ruby](https://github.com/rjortega/knowledge_database/wiki/ruby)
     * [If, Elsif Shorthand](https://github.com/rjortega/knowledge_database/wiki/if_shorthand)
     * [Methods Shorthand](https://github.com/rjortega/knowledge_database/wiki/method_shorthand)
+    * [Active Record](https://github.com/rj-ortega/knowledge_database/wiki/active_record)
 - [Git](https://github.com/rjortega/knowledge_database/wiki/git)
