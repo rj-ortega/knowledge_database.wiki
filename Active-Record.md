@@ -1,6 +1,6 @@
-# ORMs, Active Record and SQL
+# Active Record
 
-So what is an ORM? It stands for Object Relational Mapping. It is the M in the MVC (Model View Controller) pattern, which, in short, is a technique for structuring and working on a software development project. With ORMs we are provided a series of tools and data objects that allows us to more easily interact with our database.
+Active Record is an ORM for Ruby on Rails, but before we get into what Active Record gives us, lets talk about what an ORM is. ORM stands for Object Relational Mapping. It is the M in the MVC (Model View Controller) pattern, which, in short, is a technique for structuring and working on a software development project. With ORMs we are provided a series of tools and data objects that allows us to more easily interact with our database.
 
 From [Active Record](https://edgeguides.rubyonrails.org/active_record_basics.html) docs:
 
@@ -106,3 +106,5 @@ SELECT users.* FROM users
    - Sum: returns the sum of all fields in a table `User.sum("orders_placed")
 
 Note: A lot of these methods won't return an `ActiveRecord::RecordNotFound` unless you add a bang at the end of your method call. `Users.first!`
+
+Hopefully, this post has helped discover some of the tools Active Record provides as well as how to set up the associations for your tables. If you haven't looked at their documentation before I highly encourage it since it is well written and it's made working with it a pleasant experience.
