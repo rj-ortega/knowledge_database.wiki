@@ -4,5 +4,5 @@ I've always enjoyed writing and I'm going to put in the effort to explain things
 
 Hope you can get something out of it. Feel free to send me any questions or comments to rikrdo.ortega@gmail.com
 
-Find me on :link: [LinkedIn](https://www.linkedin.com/in/rj-ortega/) and :octocat: [GitHub](https://github.com/rjortega) 
+Find me on :link: [LinkedIn](https://www.linkedin.com/in/rj-ortega/) and :octocat: [GitHub](https://github.com/rj-ortega) 
  
