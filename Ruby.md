@@ -4,4 +4,6 @@ Also, Rubyists stick to the motto "Matz is nice and so we are nice." Which is a 
 
 **Blogs under Ruby** :diamonds:
 
-- [Shorthand](https://github.com/rjortega/knowledge_database/wiki/shorthand)
+- [If Shorthand](https://github.com/rj-ortega/knowledge_database/wiki/if_shorthand)
+- [Method Shorthand](https://github.com/rj-ortega/knowledge_database/wiki/method_shorthand)
+- [Active Record](https://github.com/rj-ortega/knowledge_database/wiki/active_record)
