@@ -12,7 +12,11 @@ A paradigm of high level programming. Languages that focus on procedural program
 - C
 
 ### Declarative vs Imperative
-These two paradigms focus on the _what_ a language will accomplish or the _how_ it will accomplish it respectively. Procedural and Imperative programming are often used interchangeably since they both refer to describing how a program is supposed to operate. Some declarative examples are: SQL, Prolog, OWL
+These two paradigms focus on the _what_ a language will accomplish or the _how_ it will accomplish it respectively. Procedural and Imperative programming are often used interchangeably since they both refer to describing how a program is supposed to operate. 
+Some declarative examples are:
+- SQL
+- Prolog
+- OWL
 
 ### Functional
 A paradigm of high level programming. It treats programs as evaluating mathematical functions and avoids state and mutable data. Programming in a functional stye can be accomplished in many languages but purely functional languages are not as common.
