@@ -6,4 +6,4 @@
     * [Active Record](https://github.com/rj-ortega/knowledge_database/wiki/active_record)
 - [Git](https://github.com/rjortega/knowledge_database/wiki/git)
 - [Tech Interview Topics](https://github.com/rj-ortega/knowledge_database/wiki/tech-interview-topics)
-    * [Types of Programming Languages](https://github.com/rj-ortega/knowledge_database/wiki/types_of_programming_languages)
+    * [Types of Programming Languages](https://github.com/rj-ortega/knowledge_database/wiki/types-of-programming-languages)
