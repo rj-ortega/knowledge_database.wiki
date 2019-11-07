@@ -1,0 +1,13 @@
+#Threads
+
+In one of the interviews for a company that deals with a lot of video playback performance and streaming they asked me if I knew anything about threads. Since I'm writing a blog post about it, you may be correct guessing that I was very dissatisfied with my answer. So here we go, another blog post about a tech interview question.
+
+So what is a thread, thanks to the [thread](https://simple.wikipedia.org/wiki/Thread_(computer_science)) wikipedia we have the following definition:
+
+>A thread in computer science is short for a thread of execution. Threads are a way for a program to divide (termed "split") itself into two or more simultaneously (or pseudo-simultaneously) running tasks. Threads and processes differ from one operating system to another but, in general, a thread is contained inside a process and different threads in the same process share the same resources while different processes in the same multitasking operating system do not. Threads are lightweight, in terms of the system resources they consume, as compared with processes.
+
+So let's break it down a little so if they ask you or me what a thread is we don't sound like a machine ourselves. First it's important to keep in mind that a computer can only run as many threads as there are processors in the computer. This becomes important when talking about multitasking operating systems but we won't go into that too much. Just keep in mind that there is a pipeline (queue) that helps the cpu run different processes and a scheduler that will determine which threads to run at one time. Also threads have priority orders, so the scheduler knows which threads to run and how many times, before it runs another one.
+
+So, in summary, a computer has many tasks for an application, and to do those tasks it creates processes, these processes are allocated resources to complete. These processes may have many things it needs to keep track of as its computing, and it does that by creating threads which store sets of instructions. The process starts with only one thread and adds more as it needs. These threads may share resources, but they run one at a time, jumping back and forth between them in order to complete the process.
+
+I hope that gave you a better understanding of what a thread is. There is still a lot more you can go into but this is just barely scratching the surface of it. It was certainly hard to wrap my head around it at first as it's the case with a lot of conceptual CS topics.
