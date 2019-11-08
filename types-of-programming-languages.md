@@ -17,6 +17,7 @@ Some declarative examples are:
 - SQL
 - Prolog
 - OWL
+- JSX used in React
 
 ### Functional
 A paradigm of high level programming. It treats programs as evaluating mathematical functions and avoids state and mutable data. Programming in a functional stye can be accomplished in many languages but purely functional languages are not as common.
