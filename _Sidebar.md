@@ -4,6 +4,8 @@
     * [If Shorthand](https://github.com/rjortega/knowledge_database/wiki/if_shorthand)
     * [Methods Shorthand](https://github.com/rjortega/knowledge_database/wiki/method_shorthand)
     * [Active Record](https://github.com/rj-ortega/knowledge_database/wiki/active_record)
+- [React](ttps://github.com/rjortega/knowledge_database/wiki/react)
+    * [Setting Deep State](https://github.com/rjortega/knowledge_database/wiki/setting_deep_state)
 - [Git](https://github.com/rjortega/knowledge_database/wiki/git)
 - [Tech Interview Topics](https://github.com/rj-ortega/knowledge_database/wiki/tech-interview-topics)
     * [Types of Programming Languages](https://github.com/rj-ortega/knowledge_database/wiki/types-of-programming-languages)
