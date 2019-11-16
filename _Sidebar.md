@@ -6,6 +6,7 @@
     * [Active Record](https://github.com/rj-ortega/knowledge_database/wiki/active_record)
 - [React](https://github.com/rjortega/knowledge_database/wiki/react)
     * [Setting Deep State](https://github.com/rjortega/knowledge_database/wiki/setting_deep_state)
+    * [Controlled Forms](https://github.com/rjortega/knowledge_database/wiki/controlled_forms)
 - [Git](https://github.com/rjortega/knowledge_database/wiki/git)
 - [Tech Interview Topics](https://github.com/rj-ortega/knowledge_database/wiki/tech-interview-topics)
     * [Types of Programming Languages](https://github.com/rj-ortega/knowledge_database/wiki/types-of-programming-languages)
